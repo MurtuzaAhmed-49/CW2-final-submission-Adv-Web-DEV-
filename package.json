@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "@types/node": "^18.15.6"
+  },
+  "dependencies": {
+    "aws-sdk": "^2.1342.0"
+  }
+}
